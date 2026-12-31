@@ -1,0 +1,485 @@
+.sf-notifications {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 30px;
+  color: #f5f0e7;
+  box-sizing: border-box;
+}
+
+.sf-notification-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 28px;
+}
+
+.sf-notification-eyebrow {
+  color: #d6b574;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.sf-notification-header h1 {
+  margin: 10px 0;
+  font-size: 32px;
+  color: #f5f0e7;
+}
+
+.sf-notification-header p {
+  color: #aab5c5;
+  margin: 0;
+}
+
+.sf-mark-all-btn,
+.sf-read-btn {
+  background: #d6b574;
+  color: #101b2b;
+  border: none;
+  border-radius: 8px;
+  padding: 11px 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.sf-mark-all-btn:hover,
+.sf-read-btn:hover {
+  background: #edce91;
+}
+
+.sf-notification-summary {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.sf-notification-summary div {
+  background: #101f34;
+  border: 1px solid #293b52;
+  border-radius: 14px;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sf-notification-summary strong {
+  font-size: 28px;
+  color: #d6b574;
+}
+
+.sf-notification-summary span {
+  color: #aab5c5;
+  font-size: 14px;
+}
+
+.sf-notification-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.sf-notification-card {
+  display: flex;
+  gap: 16px;
+  padding: 20px;
+  background: #101f34;
+  border: 1px solid #293b52;
+  border-radius: 14px;
+  transition: 0.2s ease;
+}
+
+.sf-notification-card:hover {
+  border-color: #d6b574;
+  transform: translateY(-2px);
+}
+
+.sf-notification-card.unread {
+  border-left: 4px solid #d6b574;
+  background: #15263d;
+}
+
+.sf-notification-icon {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  background: #293b52;
+  border-radius: 12px;
+  font-size: 20px;
+}
+
+.sf-notification-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.sf-notification-title-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.sf-notification-content h3 {
+  margin: 0;
+  color: #f5f0e7;
+  font-size: 16px;
+}
+
+.sf-notification-content p {
+  color: #b7c1ce;
+  line-height: 1.6;
+  margin: 9px 0;
+  overflow-wrap: anywhere;
+}
+
+.sf-notification-content small {
+  color: #8998aa;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.sf-unread-label {
+  background: #d6b574;
+  color: #101b2b;
+  padding: 4px 9px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.sf-read-btn {
+  padding: 8px 12px;
+  font-size: 12px;
+}
+
+.sf-notification-empty {
+  text-align: center;
+  background: #101f34;
+  border: 1px dashed #46566b;
+  border-radius: 16px;
+  padding: 55px 20px;
+}
+
+.sf-notification-empty-icon {
+  font-size: 42px;
+  margin-bottom: 12px;
+}
+
+.sf-notification-empty h2 {
+  color: #f5f0e7;
+}
+
+.sf-notification-empty p {
+  color: #aab5c5;
+}
+
+.sf-notification-loading {
+  color: #d6b574;
+  text-align: center;
+  padding: 50px;
+}
+
+.sf-notification-error {
+  background: #49252b;
+  color: #ffd9d9;
+  border: 1px solid #9d5555;
+  padding: 14px;
+  border-radius: 10px;
+  margin-bottom: 18px;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+  .sf-notifications {
+    padding: 18px;
+  }
+
+  .sf-notification-header h1 {
+    font-size: 26px;
+  }
+
+  .sf-notification-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .sf-notification-card {
+    padding: 15px;
+  }
+}
+/* ==========================================
+   SMARTFIND — PREMIUM NOTIFICATIONS DESIGN
+   ========================================== */
+
+.sf-notifications {
+  width: 100%;
+  min-height: 80vh;
+  box-sizing: border-box;
+  padding: 30px;
+  border-radius: 24px;
+
+  background: linear-gradient(
+    135deg,
+    #300817,
+    #64152f,
+    #3b0b20
+  ) !important;
+
+  border: 1px solid #a77a53;
+  box-shadow: 0 15px 40px rgba(35, 4, 17, 0.3);
+
+  color: #fff2e5 !important;
+}
+
+/* Header */
+.sf-notification-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.sf-notification-eyebrow {
+  display: inline-block;
+  color: #dfb77c !important;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.sf-notification-header h1 {
+  color: #f1d5aa !important;
+  font-size: 32px;
+  font-weight: 800;
+  margin: 5px 0 8px;
+}
+
+.sf-notification-header p {
+  color: #ead6d5 !important;
+  margin: 0;
+}
+
+/* Summary cards */
+.sf-notification-summary {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.sf-notification-summary > div {
+  padding: 22px;
+  border-radius: 17px;
+
+  background: linear-gradient(
+    145deg,
+    #681b38,
+    #491329
+  ) !important;
+
+  border: 1px solid rgba(220, 184, 133, 0.55);
+  box-shadow: 0 8px 22px rgba(20, 3, 11, 0.25);
+}
+
+.sf-notification-summary strong {
+  display: block;
+  color: #f1d5aa !important;
+  font-size: 29px;
+  margin-bottom: 7px;
+}
+
+.sf-notification-summary span {
+  color: #f5e5d9 !important;
+  font-size: 13px;
+}
+
+/* Notification list */
+.sf-notification-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Individual notification */
+.sf-notification-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 21px;
+  border-radius: 17px;
+
+  background: #f8f1e9 !important;
+  border: 1px solid #d9bd99;
+
+  box-shadow: 0 7px 18px rgba(20, 3, 11, 0.16);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.sf-notification-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(20, 3, 11, 0.25);
+}
+
+/* Unread notification */
+.sf-notification-card.unread {
+  border: 2px solid #d5a65f !important;
+  background: #fff8ed !important;
+}
+
+/* Notification icon */
+.sf-notification-icon {
+  min-width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 13px;
+  background: #ead9c8;
+  font-size: 19px;
+}
+
+/* Notification content */
+.sf-notification-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.sf-notification-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.sf-notification-title-row h3 {
+  color: #482b32 !important;
+  font-size: 17px;
+  font-weight: 800;
+  margin: 0 0 9px;
+}
+
+.sf-notification-content p {
+  color: #62464b !important;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0 0 10px;
+}
+
+.sf-notification-content small {
+  display: block;
+  color: #92766d !important;
+  font-size: 11px;
+  margin-bottom: 12px;
+}
+
+/* New label */
+.sf-unread-label {
+  color: #fff4e5 !important;
+  background: #8d3c52;
+  padding: 5px 11px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+/* Buttons */
+.sf-mark-all-btn,
+.sf-read-btn {
+  border: 1px solid #f0d6aa !important;
+  border-radius: 11px;
+  padding: 11px 18px;
+  background: linear-gradient(
+    135deg,
+    #e1c18f,
+    #b58a55
+  ) !important;
+  color: #391020 !important;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.sf-mark-all-btn:hover,
+.sf-read-btn:hover {
+  background: linear-gradient(
+    135deg,
+    #f5dfb9,
+    #cda46e
+  ) !important;
+  transform: translateY(-2px);
+}
+
+/* Empty notification area */
+.sf-notification-empty {
+  text-align: center;
+  padding: 45px 20px;
+  border-radius: 18px;
+  background: #f8f1e9 !important;
+  border: 1px solid #d9bd99;
+}
+
+.sf-notification-empty-icon {
+  font-size: 38px;
+  margin-bottom: 12px;
+}
+
+.sf-notification-empty h2 {
+  color: #482b32 !important;
+}
+
+.sf-notification-empty p {
+  color: #70545a !important;
+}
+
+/* Loading */
+.sf-notification-loading {
+  color: #f1d5aa !important;
+  text-align: center;
+  padding: 50px 20px;
+  font-weight: 700;
+}
+
+/* Error */
+.sf-notification-error {
+  padding: 14px 18px;
+  margin-bottom: 18px;
+  border-radius: 12px;
+  color: #7a172d !important;
+  background: #fff0ed !important;
+  border: 1px solid #e5a39a;
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+  .sf-notifications {
+    padding: 17px;
+    border-radius: 18px;
+  }
+
+  .sf-notification-header h1 {
+    font-size: 25px;
+  }
+
+  .sf-notification-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .sf-notification-card {
+    padding: 15px;
+    gap: 11px;
+  }
+
+  .sf-notification-title-row h3 {
+    font-size: 15px;
+  }
+}

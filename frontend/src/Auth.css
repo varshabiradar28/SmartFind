@@ -1,0 +1,434 @@
+/* =========================================
+   SMARTFIND - PREMIUM AUTHENTICATION DESIGN
+   MIDNIGHT NAVY | ROYAL BLUE | CHAMPAGNE GOLD
+========================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+.sf-reference-screen {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 35px 20px;
+  background:
+    radial-gradient(circle at 15% 15%, rgba(36, 91, 177, 0.30), transparent 35%),
+    radial-gradient(circle at 85% 85%, rgba(190, 151, 83, 0.13), transparent 30%),
+    linear-gradient(135deg, #061225, #0b1c36 55%, #071326);
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* MAIN CARD */
+
+.sf-reference-card {
+  width: 100%;
+  max-width: 1080px;
+  min-height: 650px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #ffffff;
+  border: 1px solid rgba(225, 194, 135, 0.35);
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 25px 75px rgba(0, 0, 0, 0.38);
+}
+
+/* LEFT FORM SIDE */
+
+.sf-reference-form-side {
+  position: relative;
+  padding: 35px 55px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: #ffffff;
+}
+
+.sf-reference-back {
+  position: absolute;
+  top: 25px;
+  left: 35px;
+  border: none;
+  background: transparent;
+  color: #52647c;
+  font-size: 13px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.sf-reference-back:hover {
+  color: #bd9859;
+}
+
+/* BRAND */
+
+.sf-reference-brand {
+  color: #102746;
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 42px;
+}
+
+.sf-reference-brand::first-letter {
+  color: #c29b5e;
+}
+
+/* FORM CONTENT */
+
+.sf-reference-form-content {
+  width: 100%;
+  max-width: 390px;
+  margin: 0 auto;
+}
+
+.sf-reference-role {
+  display: inline-block;
+  padding: 8px 17px;
+  border-radius: 30px;
+  background: #edf2fa;
+  color: #173c70;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+
+.sf-reference-eyebrow {
+  color: #b18b4f;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.sf-reference-form-content h1 {
+  color: #102541;
+  font-size: 34px;
+  font-weight: 750;
+  line-height: 1.2;
+  margin: 0 0 12px;
+}
+
+.sf-reference-description {
+  color: #718096;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 28px;
+}
+
+/* INPUT FORM */
+
+.sf-reference-form {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.sf-reference-form label {
+  color: #24364d;
+  font-size: 13px;
+  font-weight: 700;
+  margin-top: 5px;
+}
+
+.sf-reference-form input {
+  width: 100%;
+  height: 49px;
+  padding: 0 15px;
+  border: 1px solid #dce3ed;
+  border-radius: 9px;
+  outline: none;
+  background: #f9fbfe;
+  color: #172a43;
+  font-size: 14px;
+  transition: all 0.25s ease;
+}
+
+.sf-reference-form input:focus {
+  border-color: #315d9d;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(49, 93, 157, 0.10);
+}
+
+.sf-reference-form input::placeholder {
+  color: #a1adbd;
+}
+
+/* PASSWORD EYE BUTTON */
+
+.sf-reference-password-wrap {
+  position: relative;
+  width: 100%;
+}
+
+.sf-reference-password-wrap input {
+  padding-right: 52px;
+}
+
+.sf-reference-password-toggle {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #52647c;
+  font-size: 19px;
+  cursor: pointer;
+  border-radius: 7px;
+  z-index: 2;
+}
+
+.sf-reference-password-toggle:hover {
+  background: #edf2fa;
+}
+
+/* LOGIN BUTTON */
+
+.sf-reference-submit {
+  width: 100%;
+  height: 51px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 9px;
+  background: linear-gradient(110deg, #102b50, #24569a);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 750;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(22, 57, 102, 0.20);
+  transition: all 0.3s ease;
+}
+
+.sf-reference-submit:hover {
+  background: linear-gradient(110deg, #bd9859, #d4b77f);
+  color: #102541;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(189, 152, 89, 0.22);
+}
+
+.sf-reference-submit:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* MESSAGE */
+
+.sf-reference-message {
+  margin-top: 15px;
+  padding: 11px 13px;
+  border-radius: 8px;
+  background: #edf4ff;
+  color: #204b80;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* SIGNUP / LOGIN SWITCH */
+
+.sf-reference-switch {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  margin-top: 24px;
+  color: #7a8797;
+  font-size: 13px;
+}
+
+.sf-reference-switch button {
+  border: none;
+  background: transparent;
+  color: #bd9859;
+  font-size: 13px;
+  font-weight: 750;
+  cursor: pointer;
+}
+
+.sf-reference-switch button:hover {
+  color: #173c70;
+  text-decoration: underline;
+}
+
+/* SECURITY TEXT */
+
+.sf-reference-security {
+  margin-top: 28px;
+  text-align: center;
+  color: #9aa5b3;
+  font-size: 11px;
+}
+
+/* RIGHT IMAGE SIDE */
+
+.sf-reference-photo {
+  position: relative;
+  min-height: 650px;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+  background:
+    linear-gradient(180deg, rgba(5, 18, 39, 0.12), rgba(5, 18, 39, 0.92)),
+    url("/lost-found-welcome.jpg") center / cover no-repeat;
+}
+
+/* NEW ADMIN LOGIN PHOTO */
+
+.sf-reference-admin .sf-reference-photo {
+  background:
+    linear-gradient(180deg, rgba(5, 18, 39, 0.12), rgba(5, 18, 39, 0.82)),
+    url("/admin-login.webp") center / cover no-repeat;
+}
+
+.sf-reference-photo-overlay {
+  width: 100%;
+  padding: 55px 45px;
+  color: #ffffff;
+  position: relative;
+  z-index: 1;
+}
+
+.sf-reference-photo-tag {
+  display: inline-block;
+  padding: 9px 15px;
+  border: 1px solid rgba(222, 190, 133, 0.65);
+  border-radius: 30px;
+  color: #e3c58f;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 22px;
+}
+
+.sf-reference-photo-overlay h2 {
+  color: #ffffff;
+  font-size: 40px;
+  line-height: 1.2;
+  font-weight: 750;
+  margin: 0 0 17px;
+}
+
+.sf-reference-photo-overlay h2 span {
+  color: #e2bd7d;
+}
+
+.sf-reference-photo-overlay p {
+  max-width: 350px;
+  color: #d3dce8;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.sf-reference-photo-bottom {
+  margin-top: 55px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+  color: #d7bb87;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+/* ADMIN LOGIN ACCENT */
+
+.sf-reference-admin .sf-reference-role {
+  background: #f5efe4;
+  color: #98713b;
+}
+
+.sf-reference-admin .sf-reference-submit {
+  background: linear-gradient(110deg, #102541, #1d477d);
+}
+
+/* USER LOGIN ACCENT */
+
+.sf-reference-user .sf-reference-role {
+  background: #edf2fa;
+  color: #24518a;
+}
+
+/* TABLET RESPONSIVE */
+
+@media (max-width: 850px) {
+  .sf-reference-card {
+    max-width: 600px;
+    grid-template-columns: 1fr;
+  }
+
+  .sf-reference-form-side {
+    min-height: 620px;
+    padding: 75px 45px 40px;
+  }
+
+  .sf-reference-photo {
+    min-height: 390px;
+  }
+
+  .sf-reference-photo-overlay {
+    padding: 40px;
+  }
+
+  .sf-reference-photo-overlay h2 {
+    font-size: 34px;
+  }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 500px) {
+  .sf-reference-screen {
+    padding: 15px;
+  }
+
+  .sf-reference-card {
+    border-radius: 15px;
+  }
+
+  .sf-reference-form-side {
+    padding: 75px 24px 35px;
+    min-height: 590px;
+  }
+
+  .sf-reference-back {
+    left: 22px;
+    top: 22px;
+    font-size: 11px;
+  }
+
+  .sf-reference-brand {
+    font-size: 20px;
+    margin-bottom: 30px;
+  }
+
+  .sf-reference-form-content h1 {
+    font-size: 29px;
+  }
+
+  .sf-reference-photo {
+    min-height: 330px;
+  }
+
+  .sf-reference-photo-overlay {
+    padding: 30px 24px;
+  }
+
+  .sf-reference-photo-overlay h2 {
+    font-size: 30px;
+  }
+
+  .sf-reference-photo-bottom {
+    margin-top: 30px;
+  }
+}

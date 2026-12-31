@@ -1,0 +1,309 @@
+.admin-claims-page {
+  min-height: 100vh;
+  padding: 38px 24px 60px;
+  background: #f5f1e8;
+  color: #17283f;
+  font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+.admin-claims-container {
+  max-width: 1450px;
+  margin: auto;
+}
+
+.admin-claims-back {
+  padding: 11px 18px;
+  background: #102039;
+  color: #e3c58c;
+  border: 1px solid #263d59;
+  border-radius: 9px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.admin-claims-header {
+  margin: 42px 0 30px;
+}
+
+.admin-claims-header > span {
+  color: #9b793f;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.admin-claims-header h1 {
+  font-size: clamp(30px, 5vw, 44px);
+  margin: 12px 0;
+  color: #102039;
+}
+
+.admin-claims-header p {
+  color: #718096;
+  line-height: 1.7;
+}
+
+.admin-claims-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 17px;
+  margin-bottom: 28px;
+}
+
+.admin-claim-stat {
+  padding: 23px;
+  background: #fffdf8;
+  border: 1px solid #e7dfd0;
+  border-radius: 14px;
+  box-shadow: 0 5px 18px rgba(16, 32, 57, 0.04);
+}
+
+.admin-claim-stat span {
+  display: block;
+  color: #788496;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.admin-claim-stat strong {
+  display: block;
+  margin-top: 12px;
+  color: #142942;
+  font-size: 32px;
+}
+
+.pending-stat strong {
+  color: #b08031;
+}
+
+.approved-stat strong {
+  color: #23805c;
+}
+
+.rejected-stat strong {
+  color: #b54e4e;
+}
+
+.admin-claims-panel {
+  background: #fffdf8;
+  border: 1px solid #e7dfd0;
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 8px 25px rgba(16, 32, 57, 0.05);
+}
+
+.admin-claims-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.admin-claims-toolbar h2 {
+  color: #142942;
+  font-size: 21px;
+  margin: 0 0 6px;
+}
+
+.admin-claims-toolbar p {
+  color: #8390a0;
+  font-size: 13px;
+  margin: 0;
+}
+
+.admin-claims-refresh {
+  padding: 11px 17px;
+  background: #142942;
+  color: #e5c78f;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.admin-claims-refresh:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.admin-claims-filters {
+  display: flex;
+  gap: 13px;
+  margin-bottom: 23px;
+}
+
+.admin-claims-filters input,
+.admin-claims-filters select {
+  padding: 13px 15px;
+  border: 1px solid #ded7c9;
+  background: #fffefa;
+  color: #24364d;
+  border-radius: 9px;
+  outline: none;
+  font-size: 13px;
+}
+
+.admin-claims-filters input {
+  flex: 1;
+  min-width: 0;
+}
+
+.admin-claims-filters input:focus,
+.admin-claims-filters select:focus {
+  border-color: #ad8950;
+}
+
+.admin-claims-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.admin-claims-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 1050px;
+  text-align: left;
+}
+
+.admin-claims-table th {
+  padding: 15px 12px;
+  background: #142942;
+  color: #e5c78f;
+  font-size: 11px;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.admin-claims-table td {
+  padding: 16px 12px;
+  border-bottom: 1px solid #eee8dc;
+  color: #526176;
+  font-size: 12px;
+  vertical-align: middle;
+}
+
+.admin-claims-table tbody tr:hover {
+  background: #faf7f0;
+}
+
+.admin-claim-item {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-width: 175px;
+}
+
+.admin-claim-item img,
+.admin-claim-no-image {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  object-fit: cover;
+  border-radius: 8px;
+  background: #eee8dc;
+}
+
+.admin-claim-no-image {
+  display: grid;
+  place-items: center;
+  color: #a18451;
+  font-size: 24px;
+}
+
+.admin-claim-item strong {
+  display: block;
+  color: #1b3049;
+  font-size: 12px;
+}
+
+.admin-claim-item small {
+  display: block;
+  color: #9a7b47;
+  margin-top: 5px;
+}
+
+.admin-claim-id {
+  max-width: 150px;
+  overflow-wrap: anywhere;
+  font-size: 10px !important;
+}
+
+.admin-claim-message {
+  max-width: 190px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.admin-claim-status {
+  display: inline-block;
+  padding: 7px 11px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: capitalize;
+  white-space: nowrap;
+}
+
+.admin-claim-status.pending {
+  color: #94691d;
+  background: #fff0c9;
+}
+
+.admin-claim-status.approved {
+  color: #176b49;
+  background: #dff4e8;
+}
+
+.admin-claim-status.rejected {
+  color: #a33f3f;
+  background: #fde5e5;
+}
+
+.admin-claims-message {
+  padding: 48px 20px;
+  text-align: center;
+  color: #758194;
+  background: #faf8f2;
+  border-radius: 12px;
+}
+
+.admin-claims-message h3 {
+  color: #1a3049;
+}
+
+.admin-claims-error {
+  color: #a33f3f;
+  background: #fff0f0;
+}
+
+@media (max-width: 800px) {
+  .admin-claims-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .admin-claims-panel {
+    padding: 16px;
+  }
+}
+
+@media (max-width: 520px) {
+  .admin-claims-page {
+    padding: 22px 12px 40px;
+  }
+
+  .admin-claims-toolbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .admin-claims-filters {
+    flex-direction: column;
+  }
+
+  .admin-claims-filters input,
+  .admin-claims-filters select {
+    width: 100%;
+  }
+}

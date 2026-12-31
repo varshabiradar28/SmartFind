@@ -1,0 +1,259 @@
+/* =========================================
+   SMARTFIND - PREMIUM REPORT FOUND
+   MIDNIGHT TEAL + CHAMPAGNE GOLD
+========================================= */
+
+.report-found-page {
+  min-height: 100vh;
+  padding: 55px 20px;
+  box-sizing: border-box;
+  background:
+    radial-gradient(circle at top left, #d8c99f 0%, transparent 35%),
+    linear-gradient(135deg, #e9e5da, #f5f2e9);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  font-family: "DM Sans", sans-serif;
+}
+
+/* MAIN CARD */
+
+.report-found-card {
+  width: 100%;
+  max-width: 680px;
+  box-sizing: border-box;
+  padding: 100px 42px 42px;
+  background: #ffffff;
+  border: 1px solid rgba(214, 184, 121, 0.55);
+  border-radius: 22px;
+  box-shadow: 0 18px 55px rgba(18, 59, 58, 0.14);
+  position: relative;
+  overflow: hidden;
+}
+
+/* PREMIUM TEAL HEADER */
+
+.report-found-card::before {
+  content: "SMARTFIND  |  FOUND ITEMS";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 85px;
+  box-sizing: border-box;
+  background: linear-gradient(120deg, #123b3a, #1c514d);
+  color: #d6b879;
+  display: flex;
+  align-items: center;
+  padding: 0 30px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  border-bottom: 3px solid #d6b879;
+}
+
+/* BACK BUTTON */
+
+.found-back-button {
+  border: 1px solid #d6b879;
+  background: #f7f4eb;
+  color: #123b3a;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 10px 17px;
+  border-radius: 30px;
+  cursor: pointer;
+  margin-bottom: 25px;
+  transition: all 0.25s ease;
+}
+
+.found-back-button:hover {
+  background: #123b3a;
+  color: #d6b879;
+  transform: translateX(-3px);
+}
+
+/* HEADING */
+
+.found-eyebrow {
+  display: inline-block;
+  color: #98743b;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  background: #f5efdf;
+  padding: 8px 13px;
+  border-radius: 20px;
+}
+
+.report-found-card h1 {
+  color: #123b3a;
+  font-size: 32px;
+  font-weight: 800;
+  line-height: 1.25;
+  margin: 17px 0 10px;
+}
+
+.found-subtitle {
+  color: #68736d;
+  font-size: 15px;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+/* FORM */
+
+.report-found-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.report-found-card label {
+  color: #27312f;
+  font-size: 14px;
+  font-weight: 700;
+  margin-top: 10px;
+}
+
+/* INPUT FIELDS */
+
+.report-found-card input,
+.report-found-card select,
+.report-found-card textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 15px 16px;
+  border: 1px solid #d8d8ce;
+  border-radius: 11px;
+  background: #fbfaf6;
+  color: #27312f;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.25s ease;
+}
+
+.report-found-card input::placeholder,
+.report-found-card textarea::placeholder {
+  color: #9b9d93;
+}
+
+.report-found-card input:hover,
+.report-found-card select:hover,
+.report-found-card textarea:hover {
+  border-color: #c6a65e;
+}
+
+.report-found-card input:focus,
+.report-found-card select:focus,
+.report-found-card textarea:focus {
+  border-color: #b9954d;
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(214, 184, 121, 0.18);
+}
+
+/* TEXTAREA */
+
+.report-found-card textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+/* FILE NAME */
+
+.found-file-name {
+  color: #52645c;
+  font-size: 13px;
+  padding: 8px 2px;
+}
+
+/* SUBMIT BUTTON */
+
+.found-submit-button {
+  margin-top: 22px;
+  padding: 16px;
+  border: 1px solid #d6b879;
+  border-radius: 11px;
+  background: linear-gradient(135deg, #123b3a, #1c514d);
+  color: #f0d69c;
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(18, 59, 58, 0.18);
+  transition: all 0.3s ease;
+}
+
+.found-submit-button:hover {
+  background: linear-gradient(135deg, #0c302f, #174542);
+  box-shadow: 0 12px 25px rgba(18, 59, 58, 0.25);
+  transform: translateY(-2px);
+}
+
+.found-submit-button:active {
+  transform: translateY(0);
+}
+
+.found-submit-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* ERROR MESSAGE */
+
+.found-error {
+  color: #963c35;
+  background: #fff0ed;
+  border: 1px solid #efc4bd;
+  padding: 13px 15px;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+/* SUCCESS MESSAGE */
+
+.found-success {
+  color: #205b48;
+  background: #eaf4ed;
+  border: 1px solid #b8d8c2;
+  padding: 13px 15px;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+  .report-found-page {
+    padding: 25px 13px;
+  }
+
+  .report-found-card {
+    padding: 90px 20px 25px;
+    border-radius: 17px;
+  }
+
+  .report-found-card::before {
+    height: 60px;
+    padding: 0 20px;
+    font-size: 10px;
+    letter-spacing: 2px;
+  }
+
+  .report-found-card h1 {
+    font-size: 26px;
+  }
+
+  .found-subtitle {
+    font-size: 14px;
+  }
+
+  .report-found-card input,
+  .report-found-card select,
+  .report-found-card textarea {
+    padding: 13px;
+  }
+}

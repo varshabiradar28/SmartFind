@@ -1,0 +1,136 @@
+.claim-page {
+  min-height: 100vh;
+  padding: 35px 18px;
+  background: linear-gradient(135deg, #f6e5f1, #e9e2fa, #fbfaff);
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #49365f;
+}
+
+.claim-container {
+  max-width: 650px;
+  margin: auto;
+}
+
+.claim-back {
+  border: none;
+  background: transparent;
+  color: #60477c;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 18px;
+}
+
+.claim-card {
+  background: #fff;
+  padding: 35px;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(73, 54, 95, 0.12);
+}
+
+.claim-icon {
+  font-size: 35px;
+  margin-bottom: 12px;
+}
+
+.claim-card h1 {
+  color: #49365f;
+  font-size: 28px;
+  margin: 0 0 8px;
+}
+
+.claim-subtitle {
+  color: #82748f;
+  margin-bottom: 25px;
+}
+
+.claim-item-info {
+  padding: 18px;
+  background: #f8f3fc;
+  border-radius: 12px;
+  margin-bottom: 25px;
+}
+
+.claim-item-info h3 {
+  margin: 0 0 12px;
+  color: #60477c;
+}
+
+.claim-item-info p {
+  margin: 7px 0;
+  font-size: 14px;
+  color: #756482;
+}
+
+.claim-card label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.claim-card textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px;
+  border: 1px solid #ded4e8;
+  border-radius: 9px;
+  font-family: inherit;
+  font-size: 14px;
+  resize: vertical;
+  outline: none;
+}
+
+.claim-card textarea:focus {
+  border-color: #9674b5;
+  box-shadow: 0 0 0 3px rgba(150, 116, 181, 0.12);
+}
+
+.claim-submit {
+  width: 100%;
+  margin-top: 22px;
+  padding: 14px;
+  background: #60477c;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.claim-submit:hover {
+  background: #49365f;
+}
+
+.claim-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.claim-error,
+.claim-success {
+  padding: 12px;
+  border-radius: 8px;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.claim-error {
+  color: #a32939;
+  background: #fff0f1;
+}
+
+.claim-success {
+  color: #286b43;
+  background: #edf9f0;
+}
+
+@media (max-width: 600px) {
+  .claim-page {
+    padding: 20px 12px;
+  }
+
+  .claim-card {
+    padding: 23px 18px;
+  }
+}

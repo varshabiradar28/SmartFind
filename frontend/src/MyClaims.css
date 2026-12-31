@@ -1,0 +1,239 @@
+.my-claims-page {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 25px;
+  color: #edf3ff;
+  box-sizing: border-box;
+}
+
+.my-claims-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.my-claims-eyebrow {
+  color: #c49b5c;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.my-claims-header h1 {
+  margin: 10px 0;
+  color: #f1d49c;
+  font-size: 30px;
+}
+
+.my-claims-header p {
+  color: #9eafc6;
+  font-size: 13px;
+}
+
+.my-claims-refresh {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 9px;
+  background: linear-gradient(135deg, #f0d8a5, #bf995c);
+  color: #13223a;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.my-claims-refresh:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.my-claims-summary {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.my-claims-summary-card {
+  padding: 22px;
+  border: 1px solid rgba(214, 183, 125, 0.25);
+  border-radius: 14px;
+  background: linear-gradient(145deg, #1b3555, #10213a);
+}
+
+.my-claims-summary-card span {
+  display: block;
+  color: #aebfd5;
+  font-size: 12px;
+}
+
+.my-claims-summary-card strong {
+  display: block;
+  margin-top: 12px;
+  color: #f0d49c;
+  font-size: 30px;
+}
+
+.my-claims-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.my-claim-card {
+  padding: 23px;
+  border: 1px solid rgba(214, 183, 125, 0.23);
+  border-radius: 16px;
+  background: linear-gradient(145deg, #1b3453, #10213a);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.my-claim-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 17px;
+}
+
+.my-claim-icon {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: rgba(220, 190, 135, 0.12);
+  font-size: 22px;
+}
+
+.my-claim-status {
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.my-claim-status.pending {
+  background: rgba(231, 181, 75, 0.15);
+  color: #f1cc7e;
+}
+
+.my-claim-status.approved {
+  background: rgba(78, 212, 162, 0.15);
+  color: #70dfb4;
+}
+
+.my-claim-status.rejected {
+  background: rgba(225, 109, 120, 0.15);
+  color: #ffadb6;
+}
+
+.my-claim-card h3 {
+  margin: 0 0 10px;
+  color: #f0d49c;
+  font-size: 18px;
+}
+
+.my-claim-message {
+  min-height: 40px;
+  color: #aebfd5;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.my-claim-details {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 11px 0;
+  border-top: 1px solid rgba(130, 160, 199, 0.15);
+  font-size: 12px;
+}
+
+.my-claim-details span {
+  color: #8fa3be;
+}
+
+.my-claim-details strong {
+  color: #e6edf8;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.my-claims-empty,
+.my-claims-message {
+  min-height: 250px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  border: 1px solid rgba(214, 183, 125, 0.2);
+  border-radius: 16px;
+  background: #122640;
+  color: #aebfd5;
+  padding: 25px;
+}
+
+.my-claims-empty > span {
+  font-size: 45px;
+}
+
+.my-claims-empty h2 {
+  color: #f0d49c;
+}
+
+.my-claims-empty p {
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.my-claims-error {
+  padding: 16px;
+  border: 1px solid rgba(225, 109, 120, 0.35);
+  border-radius: 10px;
+  background: rgba(138, 47, 60, 0.17);
+  color: #ffb9c0;
+}
+
+.my-claims-loader {
+  width: 32px;
+  height: 32px;
+  margin-bottom: 15px;
+  border: 3px solid rgba(216, 188, 134, 0.2);
+  border-top-color: #dfbd7e;
+  border-radius: 50%;
+  animation: myClaimsSpin 0.8s linear infinite;
+}
+
+@keyframes myClaimsSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 850px) {
+  .my-claims-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .my-claims-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 500px) {
+  .my-claims-page {
+    padding: 15px;
+  }
+
+  .my-claims-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .my-claims-header h1 {
+    font-size: 25px;
+  }
+}

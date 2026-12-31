@@ -1,0 +1,453 @@
+
+/* SMARTFIND PROFESSIONAL LOST ITEM PAGE */
+
+.lost-page {
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+  padding: 55px 6%;
+  box-sizing: border-box;
+  background:
+    radial-gradient(ellipse at 10% 10%, #6044bb 0%, transparent 40%),
+    radial-gradient(ellipse at 90% 90%, #2459b7 0%, transparent 45%),
+    linear-gradient(135deg, #17143c, #29205d 55%, #172b59);
+  font-family: Arial, sans-serif;
+}
+
+.lost-decoration {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  filter: blur(2px);
+}
+
+.lost-decoration-one {
+  width: 280px;
+  height: 280px;
+  top: -100px;
+  right: 5%;
+  background: #a68aff20;
+}
+
+.lost-decoration-two {
+  width: 350px;
+  height: 350px;
+  bottom: -180px;
+  left: -100px;
+  background: #44c8e522;
+}
+
+.lost-layout {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 1250px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 55px;
+  align-items: center;
+}
+
+/* LEFT INTRODUCTION */
+
+.lost-intro {
+  color: white;
+  padding: 25px 0;
+}
+
+.lost-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 20px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  margin-bottom: 65px;
+}
+
+.lost-brand-icon {
+  color: #ffcf70;
+  font-size: 29px;
+}
+
+.lost-tag {
+  color: #c6b9ff;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  margin-bottom: 18px;
+}
+
+.lost-intro h1 {
+  color: white;
+  font-size: clamp(38px, 4.2vw, 58px);
+  line-height: 1.15;
+  letter-spacing: -2px;
+  margin: 0 0 22px;
+}
+
+.lost-intro h1 span {
+  color: #ffc96b;
+}
+
+.lost-intro-text {
+  max-width: 420px;
+  color: #d0cde5;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.lost-trust {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 40px;
+  padding: 18px;
+  border: 1px solid #ffffff26;
+  background: #ffffff0c;
+  border-radius: 14px;
+  max-width: 390px;
+}
+
+.lost-trust > span {
+  color: #ffcf70;
+  font-size: 27px;
+}
+
+.lost-trust strong,
+.lost-trust small {
+  display: block;
+}
+
+.lost-trust strong {
+  color: white;
+  font-size: 14px;
+}
+
+.lost-trust small {
+  color: #c4c1dc;
+  margin-top: 6px;
+  font-size: 11px;
+}
+
+.lost-steps {
+  margin-top: 40px;
+  display: grid;
+  gap: 17px;
+}
+
+.lost-step {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.lost-step span {
+  width: 35px;
+  height: 35px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  color: #ffcf70;
+  background: #ffffff15;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.lost-step p {
+  color: #e0def0;
+  font-size: 13px;
+}
+
+/* RIGHT FORM CARD */
+
+.lost-card {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 38px;
+  border-radius: 23px;
+  background: #ffffff;
+  box-shadow: 0 30px 90px #09072566;
+}
+
+.lost-card-heading {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 30px;
+}
+
+.lost-card-icon {
+  width: 55px;
+  height: 55px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #e9e2ff, #dce9ff);
+  color: #6746ca;
+  font-size: 36px;
+}
+
+.lost-card-label {
+  color: #7957ce;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  margin: 0 0 7px;
+}
+
+.lost-card-heading h2 {
+  color: #202343;
+  font-size: 25px;
+  margin: 0 0 7px;
+}
+
+.lost-card-heading p:last-child {
+  color: #85869b;
+  font-size: 12px;
+  margin: 0;
+}
+
+/* FORM FIELDS */
+
+.lost-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.lost-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.lost-field {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.lost-field label {
+  color: #34364e;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.lost-field label span {
+  color: #e65e77;
+}
+
+.lost-field input:not([type="file"]),
+.lost-field select,
+.lost-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px 14px;
+  border: 1px solid #e5e5ef;
+  border-radius: 10px;
+  background: #fafaff;
+  color: #303149;
+  font-family: inherit;
+  font-size: 13px;
+  outline: none;
+  transition: 0.2s;
+}
+
+.lost-field input:not([type="file"]),
+.lost-field select {
+  min-height: 46px;
+}
+
+.lost-field textarea {
+  resize: vertical;
+  min-height: 105px;
+  line-height: 1.6;
+}
+
+.lost-field input:focus,
+.lost-field select:focus,
+.lost-field textarea:focus {
+  border-color: #8161dc;
+  background: #fff;
+  box-shadow: 0 0 0 3px #8161dc18;
+}
+
+.lost-field input::placeholder,
+.lost-field textarea::placeholder {
+  color: #a3a4b3;
+}
+
+.lost-hint {
+  color: #9293a6;
+  font-size: 10px;
+}
+
+/* IMAGE UPLOAD */
+
+.lost-upload {
+  min-height: 150px;
+  padding: 18px;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 2px dashed #c8b8f5;
+  border-radius: 13px;
+  background: #f8f6ff;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.lost-upload:hover {
+  border-color: #7856d5;
+  background: #f0ebff;
+}
+
+.lost-upload input[type="file"] {
+  display: none;
+}
+
+.lost-upload-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.lost-upload-icon {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: #e8e0ff;
+  color: #704bd0;
+  font-size: 25px;
+}
+
+.lost-upload-content strong {
+  color: #44346e;
+  font-size: 13px;
+}
+
+.lost-upload-content span:not(.lost-upload-icon) {
+  color: #7c7b91;
+  font-size: 11px;
+}
+
+.lost-upload-content small {
+  color: #a0a0b0;
+  font-size: 10px;
+}
+
+.lost-image-preview {
+  display: block;
+  max-width: 100%;
+  max-height: 190px;
+  object-fit: contain;
+  border-radius: 9px;
+}
+
+.lost-remove-image {
+  align-self: flex-start;
+  border: none;
+  background: transparent;
+  color: #bd4564;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+/* SUBMIT BUTTON */
+
+.lost-submit {
+  width: 100%;
+  min-height: 52px;
+  border: none;
+  border-radius: 11px;
+  background: linear-gradient(110deg, #7047d5, #426ee0);
+  color: white;
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 9px 22px #6347c83b;
+  transition: 0.25s;
+}
+
+.lost-submit span {
+  margin-left: 8px;
+  font-size: 18px;
+}
+
+.lost-submit:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 13px 27px #6347c855;
+}
+
+.lost-message {
+  padding: 13px;
+  border-radius: 9px;
+  background: #eeebff;
+  color: #513b9b;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.lost-footer {
+  margin: 0;
+  color: #9999aa;
+  font-size: 11px;
+  text-align: center;
+}
+
+.lost-footer span {
+  color: #7654d3;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 950px) {
+  .lost-layout {
+    grid-template-columns: 1fr;
+    max-width: 650px;
+    gap: 25px;
+  }
+
+  .lost-brand {
+    margin-bottom: 30px;
+  }
+
+  .lost-intro h1 {
+    font-size: 43px;
+  }
+
+  .lost-steps {
+    display: none;
+  }
+}
+
+@media (max-width: 550px) {
+  .lost-page {
+    padding: 25px 14px;
+  }
+
+  .lost-card {
+    padding: 23px 17px;
+    border-radius: 17px;
+  }
+
+  .lost-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lost-card-heading h2 {
+    font-size: 21px;
+  }
+
+  .lost-intro h1 {
+    font-size: 37px;
+  }
+}

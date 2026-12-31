@@ -1,0 +1,1615 @@
+/* =====================================
+   SMARTFIND - COMPLETE APP STYLES
+===================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "DM Sans", Arial, sans-serif;
+  color: #30283d;
+  background: #f8f7fc;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* =====================================
+   HOMEPAGE
+===================================== */
+
+.home-page {
+  min-height: 100vh;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 85% 20%, #f6e5f1, transparent 35%),
+    radial-gradient(circle at 10% 80%, #e9e2fa, transparent 35%),
+    #fbfaff;
+}
+
+.home-navbar {
+  height: 85px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.home-logo {
+  font-size: 27px;
+  font-weight: 800;
+  color: #49365f;
+}
+
+.home-logo span {
+  color: #d28db5;
+}
+
+.nav-login,
+.get-started {
+  border: none;
+  border-radius: 30px;
+  padding: 13px 27px;
+  background: #60477c;
+  color: white;
+  font-weight: 700;
+  transition: 0.25s;
+}
+
+.nav-login:hover,
+.get-started:hover {
+  background: #44305e;
+  transform: translateY(-2px);
+}
+
+.home-hero {
+  min-height: 620px;
+  padding: 65px 9%;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 40px;
+}
+
+.eyebrow {
+  color: #a06e9b;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.hero-copy h1 {
+  color: #44345b;
+  font-size: clamp(38px, 5vw, 62px);
+  line-height: 1.15;
+  margin: 20px 0;
+}
+
+.hero-copy h1 span {
+  color: #c27da9;
+}
+
+.hero-description {
+  max-width: 520px;
+  color: #82788d;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.learn-button {
+  padding: 13px 25px;
+  border: 1px solid #d8cce4;
+  border-radius: 30px;
+  background: white;
+  color: #60477c;
+  font-weight: 700;
+}
+
+.learn-button:hover {
+  background: #f1eaf8;
+}
+
+.hero-note {
+  margin-top: 25px;
+  color: #a098aa;
+  font-size: 13px;
+}
+
+/* Homepage illustration */
+
+.hero-art {
+  min-height: 400px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.art-circle {
+  position: absolute;
+  width: 340px;
+  height: 340px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #e9dafa, #f9dce9);
+}
+
+.art-card {
+  position: relative;
+  z-index: 1;
+  width: 310px;
+  padding: 28px;
+  border: 1px solid #ffffff;
+  border-radius: 28px;
+  background: #ffffffd9;
+  box-shadow: 0 25px 65px #55416b25;
+  transform: rotate(-3deg);
+}
+
+.art-top {
+  text-align: center;
+  color: #a078a7;
+  font-weight: 800;
+  letter-spacing: 3px;
+  font-size: 12px;
+}
+
+.object-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  margin-top: 28px;
+  font-size: 55px;
+}
+
+.second-row {
+  font-size: 35px;
+  margin-top: 22px;
+}
+
+.art-message {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 30px;
+  padding: 15px;
+  border-radius: 16px;
+  background: #f9edf5;
+}
+
+.art-message > span {
+  font-size: 30px;
+}
+
+.art-message strong,
+.art-message small {
+  display: block;
+}
+
+.art-message small {
+  margin-top: 5px;
+  color: #8e8297;
+  font-size: 11px;
+}
+
+.floating-star,
+.floating-heart {
+  position: absolute;
+  z-index: 2;
+  color: #bd8db8;
+  font-size: 35px;
+}
+
+.star-one {
+  top: 35px;
+  right: 10%;
+}
+
+.star-two {
+  bottom: 45px;
+  left: 5%;
+}
+
+.floating-heart {
+  right: 4%;
+  bottom: 25%;
+}
+
+.home-footer {
+  padding: 25px;
+  text-align: center;
+  color: #9b91a5;
+  font-size: 13px;
+}
+
+/* =====================================
+   ADMIN AND USER ROLE SELECTION
+===================================== */
+
+.role-page {
+  min-height: 100vh;
+  padding: 30px 7%;
+  background:
+    radial-gradient(circle at 10% 10%, #e7dcf7, transparent 38%),
+    radial-gradient(circle at 90% 90%, #f9e2ec, transparent 38%),
+    #f8f7fc;
+}
+
+.role-container {
+  max-width: 850px;
+  margin: 65px auto;
+  text-align: center;
+}
+
+.role-container h1 {
+  color: #44365e;
+  font-size: 38px;
+  margin: 12px 0;
+}
+
+.role-description {
+  color: #82778f;
+  margin-bottom: 40px;
+  line-height: 1.7;
+}
+
+.role-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.role-card {
+  border: 1px solid #eee7f4;
+  border-radius: 24px;
+  padding: 35px 25px;
+  text-align: left;
+  cursor: pointer;
+  font-family: inherit;
+  transition: 0.25s ease;
+  box-shadow: 0 15px 40px #51416a12;
+}
+
+.admin-role {
+  background: #eee8fa;
+  color: #554375;
+}
+
+.user-role {
+  background: #fcebf1;
+  color: #854b68;
+}
+
+.role-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 22px 45px #51416a22;
+}
+
+.role-icon {
+  display: block;
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+.role-card h2 {
+  font-size: 23px;
+  margin-bottom: 12px;
+}
+
+.role-card p {
+  font-size: 13px;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+.role-card > span:last-child {
+  font-weight: 800;
+  font-size: 13px;
+}
+
+.selected-role {
+  text-align: center;
+  color: #52765c;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+/* =====================================
+   LOGIN AND AUTHENTICATION
+===================================== */
+
+.app-page {
+  min-height: 100vh;
+  padding: 30px 7%;
+  background:
+    radial-gradient(circle at 10% 10%, #e9e0f8, transparent 40%),
+    radial-gradient(circle at 90% 90%, #f9e6ef, transparent 40%),
+    #faf9fd;
+}
+
+.back-button {
+  border: none;
+  border-radius: 25px;
+  padding: 11px 20px;
+  background: #eee8f6;
+  color: #59446f;
+  font-weight: 700;
+}
+
+.back-button:hover {
+  background: #e2d7ef;
+}
+
+.auth-area {
+  width: 100%;
+  max-width: 450px;
+  margin: 45px auto;
+  padding: 30px;
+  border-radius: 22px;
+  background: white;
+  box-shadow: 0 15px 45px #49365f18;
+}
+
+.auth-area h1,
+.auth-area h2 {
+  color: #49365f;
+}
+
+.auth-area input,
+.auth-area textarea {
+  width: 100%;
+  margin: 9px 0;
+  padding: 13px;
+  border: 1px solid #ded6e8;
+  border-radius: 10px;
+  outline: none;
+}
+
+.auth-area input:focus,
+.auth-area textarea:focus {
+  border-color: #9a79b7;
+}
+
+.auth-area button {
+  border: none;
+  border-radius: 10px;
+  padding: 13px 20px;
+  background: #60477c;
+  color: white;
+  font-weight: 700;
+}
+
+.auth-area button:hover {
+  background: #49345f;
+}
+
+/* =====================================
+   DASHBOARD
+===================================== */
+
+.dashboard-page {
+  min-height: 100vh;
+  background: #f8f7fc;
+}
+
+.dashboard-navbar {
+  min-height: 75px;
+  padding: 15px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  box-shadow: 0 3px 18px #40304d0c;
+}
+
+.brand-button {
+  border: none;
+  background: transparent;
+  color: #49365f;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.logout-button {
+  border: none;
+  border-radius: 25px;
+  padding: 11px 23px;
+  background: #f8e9f0;
+  color: #995d7b;
+  font-weight: 700;
+}
+
+.logout-button:hover {
+  background: #f1d9e5;
+}
+
+.dashboard-content {
+  max-width: 1100px;
+  margin: auto;
+  padding: 65px 30px;
+}
+
+.dashboard-content h1 {
+  color: #49365f;
+  font-size: 38px;
+  margin: 12px 0;
+}
+
+.dashboard-intro {
+  color: #8a8193;
+  margin-bottom: 35px;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.dashboard-card {
+  min-height: 210px;
+  padding: 28px;
+  border: 1px solid #eee7f4;
+  border-radius: 22px;
+  text-align: left;
+  transition: 0.25s ease;
+  box-shadow: 0 12px 30px #40304d0a;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 35px #40304d18;
+}
+
+.dashboard-card h2 {
+  margin: 15px 0 8px;
+  color: #49365f;
+}
+
+.dashboard-card p {
+  color: #82788d;
+  line-height: 1.6;
+}
+
+.dashboard-icon {
+  font-size: 36px;
+}
+
+.pink-card {
+  background: #fff0f5;
+}
+
+.blue-card {
+  background: #edf4ff;
+}
+
+.purple-card {
+  background: #f1edff;
+}
+
+.peach-card {
+  background: #fff1e8;
+}
+
+.card-link {
+  display: inline-block;
+  margin-top: 12px;
+  color: #74558f;
+  font-weight: 800;
+}
+
+/* =====================================
+   OTHER PAGES
+===================================== */
+
+.simple-page {
+  min-height: 100vh;
+  padding: 30px 7%;
+  background: #f8f7fc;
+}
+
+.coming-card {
+  max-width: 600px;
+  margin: 70px auto;
+  padding: 45px 30px;
+  text-align: center;
+  border-radius: 24px;
+  background: white;
+  box-shadow: 0 15px 45px #49365f12;
+}
+
+.coming-card h1 {
+  color: #49365f;
+}
+
+.coming-card p {
+  color: #82788d;
+}
+
+/* =====================================
+   REPORT FORM SUPPORT
+===================================== */
+
+.report-container,
+.report-form {
+  width: 100%;
+  max-width: 650px;
+  margin: 35px auto;
+  padding: 30px;
+  border-radius: 20px;
+  background: white;
+  box-shadow: 0 12px 35px #49365f12;
+}
+
+.report-container input,
+.report-container textarea,
+.report-form input,
+.report-form textarea,
+.report-form select {
+  width: 100%;
+  margin: 9px 0 17px;
+  padding: 13px;
+  border: 1px solid #ded6e8;
+  border-radius: 10px;
+}
+
+.report-container button,
+.report-form button {
+  border: none;
+  border-radius: 10px;
+  padding: 13px 22px;
+  background: #60477c;
+  color: white;
+  font-weight: 700;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 750px) {
+  .home-hero {
+    grid-template-columns: 1fr;
+    padding: 45px 7%;
+  }
+
+  .hero-art {
+    min-height: 350px;
+  }
+
+  .home-navbar {
+    padding: 0 6%;
+  }
+
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-content {
+    padding: 40px 7%;
+  }
+
+  .dashboard-content h1 {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 600px) {
+  .role-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .role-container {
+    margin: 35px auto;
+  }
+
+  .role-container h1 {
+    font-size: 29px;
+  }
+
+  .role-card {
+    padding: 27px 22px;
+  }
+
+  .auth-area {
+    padding: 22px;
+  }
+
+  .hero-copy h1 {
+    font-size: 39px;
+  }
+
+  .art-card {
+    width: 270px;
+  }
+
+  .art-circle {
+    width: 290px;
+    height: 290px;
+  }
+}
+
+/* ===================================
+   SMARTFIND FUTURISTIC LOGIN DESIGN
+=================================== */
+
+.sf-auth-screen {
+  --accent: #d6ad61;
+  --accent-light: #f3d99f;
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+  padding: 35px;
+  color: #f5f5fa;
+  background: #080e1d;
+  font-family: "DM Sans", Arial, sans-serif;
+}
+
+.sf-auth-screen.sf-user {
+  --accent: #36c9e8;
+  --accent-light: #a0edff;
+}
+
+.sf-glow {
+  position: absolute;
+  width: 450px;
+  height: 450px;
+  border-radius: 50%;
+  filter: blur(110px);
+  opacity: 0.17;
+  pointer-events: none;
+}
+
+.sf-glow-one {
+  background: var(--accent);
+  top: -200px;
+  left: -130px;
+}
+
+.sf-glow-two {
+  background: #3158a8;
+  right: -180px;
+  bottom: -200px;
+}
+
+.sf-auth-layout {
+  position: relative;
+  z-index: 1;
+  max-width: 1250px;
+  min-height: calc(100vh - 70px);
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  border: 1px solid #ffffff16;
+  border-radius: 28px;
+  overflow: hidden;
+  background: #101a2c;
+  box-shadow: 0 30px 100px #00000070;
+}
+
+/* LEFT SIDE */
+
+.sf-visual {
+  position: relative;
+  padding: 42px 55px 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 65% 55%, #243e604a, transparent 40%),
+    linear-gradient(145deg, #101d32, #080e1d);
+}
+
+.sf-brand {
+  color: white;
+  font-size: 23px;
+  font-weight: 900;
+  letter-spacing: 3px;
+}
+
+.sf-brand-icon {
+  color: var(--accent);
+  margin-right: 12px;
+}
+
+.sf-visual-content {
+  margin: 35px 0;
+}
+
+.sf-kicker,
+.sf-form-kicker {
+  color: var(--accent);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.sf-visual-content h1 {
+  color: #ffffff;
+  font-size: clamp(35px, 4vw, 55px);
+  line-height: 1.15;
+  margin: 20px 0;
+}
+
+.sf-visual-content h1 span {
+  color: var(--accent-light);
+}
+
+.sf-visual-description {
+  max-width: 390px;
+  color: #a9b6c9;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* DECORATIVE OBJECT SCENE */
+
+.sf-object-scene {
+  height: 270px;
+  max-width: 420px;
+  margin: 15px auto;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sf-main-object {
+  width: 135px;
+  height: 135px;
+  border-radius: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 65px;
+  background: linear-gradient(145deg, #263b57, #111e34);
+  border: 1px solid var(--accent);
+  box-shadow:
+    0 0 35px #00000070,
+    0 0 45px color-mix(in srgb, var(--accent) 30%, transparent);
+  animation: sf-float 4s ease-in-out infinite;
+}
+
+.sf-orbit {
+  position: absolute;
+  width: 230px;
+  height: 230px;
+  border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent);
+  border-radius: 50%;
+}
+
+.sf-orbit-two {
+  width: 310px;
+  height: 170px;
+  transform: rotate(-28deg);
+}
+
+.sf-floating-object {
+  position: absolute;
+  font-size: 28px;
+  padding: 12px;
+  border: 1px solid #ffffff20;
+  border-radius: 15px;
+  background: #1a2a40;
+  box-shadow: 0 10px 30px #00000050;
+}
+
+.object-one {
+  top: 25px;
+  left: 18%;
+}
+
+.object-two {
+  right: 15%;
+  top: 45px;
+}
+
+.object-three {
+  right: 22%;
+  bottom: 20px;
+}
+
+.sf-floating-star {
+  position: absolute;
+  color: var(--accent-light);
+  font-size: 30px;
+  left: 20%;
+  bottom: 25px;
+}
+
+.sf-feature {
+  color: #c1cada;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+}
+
+.sf-feature span {
+  color: var(--accent);
+  margin-right: 8px;
+}
+
+.sf-visual-footer {
+  color: #738096;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+/* RIGHT SIDE */
+
+.sf-form-side {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 45px;
+  background:
+    radial-gradient(circle at 90% 10%, #283c5b40, transparent 40%),
+    #111a2b;
+}
+
+.sf-auth-card {
+  width: 100%;
+  max-width: 390px;
+  padding: 35px;
+  border: 1px solid #ffffff20;
+  border-radius: 22px;
+  background: #ffffff08;
+  box-shadow: 0 20px 60px #00000030;
+  backdrop-filter: blur(15px);
+}
+
+.sf-role-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 15px;
+  border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent);
+  border-radius: 30px;
+  color: var(--accent-light);
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.sf-role-tag span {
+  font-size: 17px;
+}
+
+.sf-form-kicker {
+  margin-top: 35px;
+  font-size: 10px;
+}
+
+.sf-auth-card h2 {
+  color: #ffffff;
+  font-size: 32px;
+  margin: 12px 0;
+}
+
+.sf-form-description {
+  color: #9eacc0;
+  font-size: 13px;
+  line-height: 1.7;
+  margin-bottom: 28px;
+}
+
+.sf-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sf-form label {
+  color: #d8dfeb;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.sf-form input {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #ffffff24;
+  border-radius: 10px;
+  outline: none;
+  color: #ffffff;
+  background: #07101f;
+  transition: 0.25s;
+}
+
+.sf-form input::placeholder {
+  color: #78879c;
+}
+
+.sf-form input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 15%, transparent);
+}
+
+.sf-submit {
+  margin-top: 15px;
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  color: #111827;
+  background: linear-gradient(110deg, var(--accent-light), var(--accent));
+  font-size: 14px;
+  font-weight: 900;
+  transition: 0.25s;
+}
+
+.sf-submit:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px color-mix(in srgb, var(--accent) 25%, transparent);
+}
+
+.sf-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.sf-message {
+  padding: 12px;
+  border-radius: 9px;
+  color: var(--accent-light);
+  background: #ffffff10;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.sf-switch {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  margin-top: 25px;
+  color: #aab6c8;
+  font-size: 12px;
+}
+
+.sf-switch button {
+  border: none;
+  background: transparent;
+  color: var(--accent-light);
+  font-weight: 800;
+}
+
+.sf-security {
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid #ffffff18;
+  color: #8391a6;
+  text-align: center;
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+.sf-security span {
+  color: var(--accent);
+  margin-right: 5px;
+}
+
+@keyframes sf-float {
+  0%, 100% {
+    transform: translateY(0) rotate(-3deg);
+  }
+  50% {
+    transform: translateY(-13px) rotate(3deg);
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 850px) {
+  .sf-auth-screen {
+    padding: 15px;
+  }
+
+  .sf-auth-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .sf-visual {
+    min-height: 430px;
+    padding: 30px;
+  }
+
+  .sf-visual-content h1 {
+    font-size: 38px;
+  }
+
+  .sf-object-scene {
+    height: 210px;
+  }
+
+  .sf-form-side {
+    padding: 30px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .sf-auth-card {
+    padding: 25px 20px;
+  }
+
+  .sf-visual {
+    min-height: 400px;
+    padding: 25px;
+  }
+
+  .sf-object-scene {
+    transform: scale(0.85);
+  }
+}
+
+.sf-reference-photo {
+  position: relative;
+  min-height: 650px;
+  overflow: hidden;
+  background:
+    linear-gradient(
+      180deg,
+      transparent 35%,
+      rgba(8, 17, 29, 0.78) 100%
+    ),
+    url("https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1600&q=90");
+  background-size: cover;
+  background-position: center;
+  border-radius: 0 25px 25px 0;
+}
+/* =====================================
+   SMARTFIND - COLORFUL USER DASHBOARD
+===================================== */
+
+.dashboard-page {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 10% 15%, #ffd9e8 0, transparent 30%),
+    radial-gradient(circle at 90% 20%, #d9eaff 0, transparent 30%),
+    radial-gradient(circle at 50% 100%, #e8d9ff 0, transparent 40%),
+    #fffaff;
+}
+
+.dashboard-navbar {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(15px);
+  border-bottom: 1px solid #ffffff;
+}
+
+.dashboard-content {
+  max-width: 1150px;
+  padding-top: 65px;
+}
+
+.dashboard-content h1 {
+  color: #49336d;
+  font-size: 40px;
+}
+
+.dashboard-intro {
+  color: #82758f;
+  font-size: 16px;
+  margin-bottom: 40px;
+}
+
+.dashboard-grid {
+  gap: 28px;
+}
+
+.dashboard-card {
+  min-height: 235px;
+  padding: 30px;
+  border: 1px solid rgba(255,255,255,0.9);
+  border-radius: 26px;
+  box-shadow: 0 12px 30px rgba(89, 60, 120, 0.10);
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.dashboard-card::after {
+  content: "";
+  position: absolute;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.35);
+  right: -45px;
+  bottom: -65px;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-9px) scale(1.02);
+  box-shadow: 0 20px 40px rgba(89, 60, 120, 0.18);
+}
+
+.dashboard-icon {
+  font-size: 43px;
+}
+
+.dashboard-card h2 {
+  color: #49365f;
+  font-size: 23px;
+}
+
+.dashboard-card p {
+  color: #766b83;
+  font-size: 14px;
+}
+
+.pink-card {
+  background: linear-gradient(135deg, #ffd6e7, #fff0f6);
+}
+
+.blue-card {
+  background: linear-gradient(135deg, #cce8ff, #edf7ff);
+}
+
+.purple-card {
+  background: linear-gradient(135deg, #ded0ff, #f3edff);
+}
+
+.peach-card {
+  background: linear-gradient(135deg, #ffddc9, #fff1e8);
+}
+
+.card-link {
+  color: #8052a5;
+  font-size: 14px;
+}
+
+.brand-button {
+  color: #8052ad;
+}
+
+.logout-button {
+  background: linear-gradient(135deg, #ff8bb5, #bd8be8);
+  color: white;
+}
+
+.dashboard-content .eyebrow {
+  color: #a45ca8;
+}
+
+@media (max-width: 650px) {
+  .dashboard-content h1 {
+    font-size: 29px;
+  }
+
+  .dashboard-card {
+    min-height: 205px;
+  }
+}
+
+/* ==========================================
+   SMARTFIND PROFESSIONAL ADMIN DASHBOARD
+========================================== */
+
+.admin-dashboard {
+  min-height: 100vh;
+  background: #f3f5fb;
+  color: #19243a;
+}
+
+.admin-dashboard .dashboard-navbar {
+  background: #111b32;
+  color: white;
+  min-height: 76px;
+  padding: 15px 5%;
+  border-bottom: 1px solid #293651;
+}
+
+.admin-dashboard .brand-button {
+  color: white;
+}
+
+.admin-dashboard .dashboard-navbar > span {
+  color: #aebbd2;
+  font-weight: 600;
+}
+
+.admin-dashboard .logout-button {
+  background: #e44e68;
+  color: white;
+}
+
+.admin-dashboard .dashboard-content {
+  max-width: 1250px;
+  padding: 55px 30px;
+}
+
+.admin-dashboard .eyebrow {
+  color: #6579ce;
+  letter-spacing: 2px;
+}
+
+.admin-dashboard .dashboard-content h1 {
+  color: #19243a;
+  font-size: 36px;
+  font-weight: 800;
+}
+
+.admin-dashboard .dashboard-intro {
+  color: #77839a;
+  margin-bottom: 35px;
+}
+
+.admin-dashboard .dashboard-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.admin-dashboard .dashboard-card {
+  min-height: 210px;
+  padding: 28px;
+  border: 1px solid #e6eaf2;
+  border-radius: 18px;
+  background: white;
+  box-shadow: 0 8px 25px rgba(31, 48, 83, 0.06);
+  transition: 0.3s ease;
+}
+
+.admin-dashboard .dashboard-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 35px rgba(31, 48, 83, 0.12);
+}
+
+.admin-dashboard .dashboard-card h2 {
+  color: #202e49;
+  font-size: 21px;
+}
+
+.admin-dashboard .dashboard-card p {
+  color: #7b879c;
+}
+
+.admin-dashboard .pink-card {
+  background: linear-gradient(135deg, #fff0f2, #ffffff);
+  border-top: 4px solid #ed718d;
+}
+
+.admin-dashboard .blue-card {
+  background: linear-gradient(135deg, #eaf3ff, #ffffff);
+  border-top: 4px solid #5c9de8;
+}
+
+.admin-dashboard .purple-card {
+  background: linear-gradient(135deg, #f0edff, #ffffff);
+  border-top: 4px solid #9278e8;
+}
+
+.admin-dashboard .peach-card {
+  background: linear-gradient(135deg, #fff1e8, #ffffff);
+  border-top: 4px solid #ed9b63;
+}
+
+.admin-dashboard .card-link {
+  color: #536dc4;
+  font-weight: 800;
+}
+
+/* USER DASHBOARD */
+
+.user-dashboard {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 10% 10%, #e3f3ff, transparent 35%),
+    radial-gradient(circle at 90% 90%, #f8e6f5, transparent 35%),
+    #f8faff;
+}
+
+.user-dashboard .dashboard-navbar {
+  background: #ffffffed;
+}
+
+.user-dashboard .dashboard-content {
+  max-width: 1200px;
+}
+
+.user-dashboard .dashboard-card {
+  border-radius: 22px;
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+  .admin-dashboard .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-dashboard .dashboard-content h1 {
+    font-size: 28px;
+  }
+
+  .admin-dashboard .dashboard-content {
+    padding: 35px 20px;
+  }
+
+  .admin-dashboard .dashboard-navbar {
+    padding: 15px 20px;
+  }
+}
+.welcome-page {
+  width: 100%;
+  height: 100vh;
+  position: fixed;
+  inset: 0;
+
+  background-image: url("/lost-found-welcome.jpg");
+  background-position: center;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+
+.welcome-login-hotspot {
+  position: absolute;
+  right: 2.5%;
+  bottom: 3.5%;
+  width: 23%;
+  height: 15%;
+  border: none;
+  border-radius: 50px;
+  background: transparent;
+  cursor: pointer;
+}.welcome-page {
+  width: 100%;
+  height: 100vh;
+  position: fixed;
+  inset: 0;
+
+  background-image: url("/lost-found-welcome.jpg");
+  background-position: center;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+
+.welcome-login-hotspot {
+  position: absolute;
+  right: 2.5%;
+  bottom: 3.5%;
+  width: 23%;
+  height: 15%;
+  border: none;
+  border-radius: 50px;
+  background: transparent;
+  cursor: pointer;
+}.welcome-page {
+  width: 100%;
+  height: 100vh;
+  position: fixed;
+  inset: 0;
+
+  background-image: url("/lost-found-welcome.jpg");
+  background-position: center;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+
+.welcome-login-hotspot {
+  position: absolute;
+  right: 2.5%;
+  bottom: 3.5%;
+  width: 23%;
+  height: 15%;
+  border: none;
+  border-radius: 50px;
+  background: transparent;
+  cursor: pointer;
+}
+/* =================================
+   LOST AND FOUND PORTAL - FIRST HOME
+   ================================= */
+
+.welcome-page {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100vh;
+  min-height: 100vh;
+  overflow: hidden;
+
+  background-image: url("/lost-found-welcome.jpg");
+  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* LOGIN BUTTON CLICK AREA */
+
+.welcome-login-hotspot {
+  position: absolute;
+  right: 2.5%;
+  bottom: 3.5%;
+  width: 23%;
+  height: 15%;
+
+  background: transparent;
+  border: none;
+  border-radius: 60px;
+  cursor: pointer;
+  z-index: 10;
+}
+
+/* LOGIN BUTTON ACCESSIBILITY */
+
+.welcome-login-hotspot:focus-visible {
+  outline: 3px solid #e9bd55;
+  outline-offset: 4px;
+}
+
+/* MOBILE SCREEN */
+
+@media (max-width: 600px) {
+  .welcome-page {
+    background-size: 100% 100%;
+  }
+
+  .welcome-login-hotspot {
+    right: 2%;
+    bottom: 3%;
+    width: 35%;
+    height: 13%;
+  }/* AIRPORT WELCOME PAGE */
+
+.welcome-page {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.welcome-login-hotspot {
+  position: absolute;
+  right: 2.5%;
+  bottom: 4%;
+  width: 23%;
+  height: 15%;
+  border: none;
+  border-radius: 60px;
+  background: transparent;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.welcome-login-hotspot:focus-visible {
+  outline: 3px solid #e9bd55;
+  outline-offset: 4px;
+}
+
+@media (max-width: 600px) {
+  .welcome-login-hotspot {
+    right: 2%;
+    bottom: 3%;
+    width: 35%;
+    height: 15%;
+  }
+}
+}
+/* AIRPORT WELCOME PAGE */
+
+.welcome-page {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.welcome-login-hotspot {
+  position: absolute;
+  right: 2.5%;
+  bottom: 4%;
+  width: 23%;
+  height: 15%;
+  border: none;
+  border-radius: 60px;
+  background: transparent;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.welcome-login-hotspot:focus-visible {
+  outline: 3px solid #e9bd55;
+  outline-offset: 4px;
+}
+
+@media (max-width: 600px) {
+  .welcome-login-hotspot {
+    right: 2%;
+    bottom: 3%;
+    width: 35%;
+    height: 15%;
+  }
+}
+/* ===== SMARTFIND PREMIUM COPYRIGHT HIGHLIGHT ===== */
+
+footer {
+  background: linear-gradient(
+    135deg,
+    #f3e5d2,
+    #fffaf1,
+    #ead8c4
+  ) !important;
+  border-top: 2px solid #c5a16c !important;
+  padding: 22px 15px !important;
+  text-align: center !important;
+  box-shadow: 0 -4px 18px rgba(72, 43, 50, 0.08) !important;
+}
+
+footer p {
+  display: inline-block !important;
+  padding: 12px 25px !important;
+  margin: 0 auto !important;
+  border: 1px solid #c5a16c !important;
+  border-radius: 30px !important;
+  background: #482b32 !important;
+  color: #f8e8c9 !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.7px !important;
+  box-shadow: 0 4px 12px rgba(72, 43, 50, 0.15) !important;
+}
+
+footer p::first-letter {
+  color: #e3bd7e !important;
+}
+/* ===== BLACK COPYRIGHT HIGHLIGHT ===== */
+
+footer {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+footer p {
+  display: inline-block !important;
+  background: #171717 !important;
+  color: #ffffff !important;
+  padding: 12px 24px !important;
+  border-radius: 8px !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.5px !important;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.2) !important;
+}
+
+footer p::first-letter {
+  color: #e5c58a !important;
+}
+/* Copyright text - black highlight */
+footer p:last-child {
+  display: inline-block !important;
+  background-color: #000000 !important;
+  color: #ffffff !important;
+  padding: 10px 18px !important;
+  border-radius: 6px !important;
+  font-weight: 600 !important;
+}
